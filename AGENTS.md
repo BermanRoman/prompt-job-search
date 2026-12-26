@@ -13,6 +13,7 @@
 - [job-search-methodology.md](job-search-methodology.md) — полные содержательные карточки с адресным чтением по этапам.
 - [contracts/work-evidence-v1.md](contracts/work-evidence-v1.md) — общий контракт происхождения данных, измерений и границ передачи.
 - [roles/reviewer.md](roles/reviewer.md) и [roles/target-reader.md](roles/target-reader.md) — независимые проверки.
+- [roles/breaker.md](roles/breaker.md) — проход на копии перед сдачей, условия запуска внутри.
 - [templates/task.md](templates/task.md) — локальное состояние случая.
 
 До изменения прочитай назначенные файлы и Git-статус, сохраняй чужие изменения и согласованные интерфейсы.
